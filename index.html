@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Kumar Pal | Linux System Administrator</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><strong>Raj Kumar Pal</strong><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+
+<header class="grid">
+  <div>
+    <h1>Raj Kumar Pal</h1>
+    <h3>Linux System Administrator in Mumbai</h3>
+    <p id="typed" aria-live="off" style="font-weight:700;color:var(--accent);min-height:1.6em"></p>
+    <p>3+ years managing Linux servers and IT infrastructure on RHEL and Ubuntu, with a focus on server performance, security and reliable operations.</p>
+    <div class="row"><a class="btn" href="#experience">See my experience</a><a class="btn" href="resume.pdf" download="Raj_Kumar_Pal_Resume.pdf">Download résumé</a></div>
+  </div>
+  <div class="term">
+    <div id="out" aria-live="polite">Type "help" or tap a command. Each one also takes you to its section. Tab completes, up arrow repeats.
+</div>
+    <label>raj@linux:~$ <input id="cmd" autocomplete="off" autocapitalize="off" style="background:none;border:0;color:inherit;font:inherit;width:55%" aria-label="Terminal command"></label>
+    <div class="row" id="cmds"></div>
+  </div>
+</header>
+
+<section id="skills"><h2>Skills</h2><div class="row" id="skillTabs"></div><div class="tags" id="skillList"></div></section>
+
+<section id="experience"><h2>Experience</h2><div class="grid">
+  <details class="card" open><summary><b>Senior Software Engineer, Capgemini</b><br><small>Linux Administration, Mumbai. Oct 2023 to present. Client: global retail and footwear company.</small></summary><ul><li>Administer Linux servers: users, groups, permissions, LVM and access control.</li><li>Automated routine tasks with Bash and cron, cutting manual effort by about 70%.</li><li>Monitor CPU, memory, disk and processes, and troubleshoot Linux, network and Nginx issues.</li><li>Handle updates, security patching, packages and secure file transfers.</li><li>Analyse logs, manage SSH access and run routine health checks.</li></ul></details>
+  <details class="card"><summary><b>Software Engineer Trainee, 9Envoy Technologies</b><br><small>Raipur. May 2023 to Oct 2023.</small></summary><ul><li>Built a JavaFX diet management app with Java, SceneBuilder and MySQL to support 500+ users.</li><li>Designed role-based dashboards for users and admins, with diet plans and meal tracking.</li><li>Automated invoices and emailed diet plans, reducing manual admin work by about 90%.</li></ul></details>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><h3>Highly available image compression app</h3>
+  <p>AWS EC2, ALB, S3, Lambda and Rekognition. Select a part to see what it does.</p>
+  <div class="row" id="arch"></div>
+  <p class="card" id="archText" aria-live="polite" style="margin-top:16px"></p>
+</section>
+
+<section id="education"><h2>Education</h2><div class="grid">
+  <div class="card"><h3>B.Tech, Information Technology</h3><p>CSVTU, Bhilai. Aug 2018 to Mar 2022. CGPA 7.4/10.</p></div>
+</div></section>
+
+<section id="certifications"><h2>Certifications</h2><div class="grid">
+  <div class="card"><h3>AWS Certified Cloud Practitioner</h3><p>Valid Sep 2026 to Sep 2029.</p></div>
+  <div class="card"><h3>Microsoft Intro to Computers and OS and Security</h3><p>Certificate ID: 9TEEXKPC3RA7</p></div>
+</div></section>
+
+<section id="contact"><h2>Get in touch</h2><p><a href="mailto:rpal8882@gmail.com">rpal8882@gmail.com</a></p><div class="row"><button id="copy">Copy email</button></div></section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
